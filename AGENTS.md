@@ -10,6 +10,7 @@ Jetpack Compose 浮层容器库，支持对齐容器的普通浮层（`Layer` / 
 | `:app` | `com.sd.demo.compose_layer` | 示例应用，按特性拆分为独立的 `Sample*` Activity |
 
 - Maven 发布信息（坐标 `io.github.zj565061763.android:compose-layer` 与版本号）配置在 `lib/gradle.properties`。
+- JitPack 构建配置在 `jitpack.yml`（坐标 `com.github.zj565061763:compose-layer`），版本变更记录维护在 `CHANGELOG.md`。
 
 ## 构建与验证命令
 
